@@ -1,0 +1,1 @@
+# TARON-OPTI-MINER v1.2
